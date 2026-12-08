@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Build output and packaged binaries
+build/
+build-*/
+dist/
+*.spec
+*.exe
+*.zip
+
+# Local GUI settings, logs and crash reports
+lancontrol_gui.json
+*.log
+crash.log
+*.part
+
+# Secrets: never commit the real pairing key
+*.key
+!tests/fixtures/test.key
+
+# OS junk
+.DS_Store
+Thumbs.db
